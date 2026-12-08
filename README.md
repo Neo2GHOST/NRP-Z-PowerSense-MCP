@@ -1,6 +1,10 @@
 # NRP-Z PowerSense MCP — AI control of Rohde & Schwarz NRP-Z USB power sensors
 
-> 📷 *A photo of the instrument will be added here.*
+<p align="center">
+  <img src="docs/images/rs-nrp-z92.jpg" alt="Rohde & Schwarz NRP-Z92 average power sensor (9 kHz – 6 GHz, 2 nW – 2 W) with its matched 6 GHz attenuator" width="260">
+</p>
+
+<p align="center"><sub>Rohde & Schwarz NRP-Z92 average power sensor (9 kHz – 6 GHz, 2 nW – 2 W) with its matched 6 GHz attenuator — the sensor this server was developed and tested on. Photo: Neo2GHOST.</sub></p>
 
 **NRP-Z PowerSense** is a [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server that turns a
 **Rohde & Schwarz NRP-Z92** USB average power sensor (3-path diode sensor, 9 kHz – 6 GHz, −57 … +33 dBm) into an RF
